@@ -1,7 +1,9 @@
----- Rackodo's Hyprland Config
----- 
----- Now viewing:
----- LOADER
+-- #########################
+-- Rackodo's Hyprland Config
+-- -------------------------
+-- Now viewing:
+-- LOADER
+-- #########################
 
 require('land/00_monitors')
 require('land/01_programs-autostart')

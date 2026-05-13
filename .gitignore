@@ -1,6 +1,7 @@
 .config/btop/*
 .config/dconf/*
 .config/Code/*
+.config/copyparty/*
 .config/discord/*
 .config/gh/*
 .config/go/*
@@ -8,6 +9,7 @@
 .config/mozilla/*
 .config/pulse/*
 .config/systemd/*
+.config/Thunar/*
 .config/vscode-sqltools/*
 .config/xfce4/*
 
