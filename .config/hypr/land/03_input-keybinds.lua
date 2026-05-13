@@ -1,7 +1,9 @@
----- Rackodo's Hyprland Config
-----
----- Now viewing:
----- INPUT, KEYBINDS
+-- #########################
+-- Rackodo's Hyprland Config
+-- -------------------------
+-- Now viewing:
+-- INPUT, KEYBINDS
+-- #########################
 
 -- INPUT
 hl.config({
@@ -53,6 +55,8 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
 
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("killall waybar && waybar"))
+
+hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("grim -g \"$(slurp -o)\" ~/Pictures/$(date +'%s_grim.png')"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))

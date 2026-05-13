@@ -1,7 +1,9 @@
-### Rackodo's ZSH Config
-###
-### Now viewing:
-### KEYBINDS
+# ####################
+# Rackodo's ZSH Config
+# --------------------
+# Now viewing:
+# KEYBINDS
+# ####################
 
 bindkey -e
 

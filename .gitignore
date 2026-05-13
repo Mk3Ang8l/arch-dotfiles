@@ -1,0 +1,15 @@
+.config/btop/*
+.config/dconf/*
+.config/Code/*
+.config/discord/*
+.config/gh/*
+.config/go/*
+.config/gtk*/*
+.config/mozilla/*
+.config/pulse/*
+.config/systemd/*
+.config/vscode-sqltools/*
+.config/xfce4/*
+
+.config/mimeapps.list
+.config/pavucontrol.ini

@@ -1,7 +1,9 @@
-### Rackodo's ZSH Config
-###
-### Now viewing:
-### PLUGINS
+# ####################
+# Rackodo's ZSH Config
+# --------------------
+# Now viewing:
+# PLUGINS
+# ####################
 
 # Syntax highlighting
 zinit light zsh-users/zsh-syntax-highlighting

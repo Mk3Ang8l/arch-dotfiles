@@ -1,7 +1,9 @@
----- Rackodo's Hyprland Config
-----
----- Now viewing:
----- APPEARANCE
+-- #########################
+-- Rackodo's Hyprland Config
+-- -------------------------
+-- Now viewing:
+-- APPEARANCE
+-- #########################
 
 hl.config({
 	general = {
@@ -16,7 +18,7 @@ hl.config({
 		},
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
-		resize_on_border = false,
+		resize_on_border = true,
 
 		-- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
 		allow_tearing = false,
@@ -35,7 +37,7 @@ hl.config({
 
 		-- Change transparency of focused and unfocused windows
 		active_opacity = 1.0,
-		inactive_opacity = 1.0,
+		inactive_opacity = 0.8,
 
 		shadow = {
 			enabled = true,

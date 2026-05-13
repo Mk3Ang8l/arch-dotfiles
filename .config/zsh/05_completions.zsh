@@ -1,7 +1,9 @@
-### Rackodo's ZSH Config
-###
-### Now viewing:
-### COMPLETIONS
+# ####################
+# Rackodo's ZSH Config
+# --------------------
+# Now viewing:
+# COMPLETIONS
+# ####################
 
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"

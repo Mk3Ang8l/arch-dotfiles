@@ -1,7 +1,9 @@
----- Rackodo's Hyprland Config
----- 
----- Now viewing:
----- PROGRAMS, AUTOSTART
+-- #########################
+-- Rackodo's Hyprland Config
+-- -------------------------
+-- Now viewing:
+-- PROGRAMS, AUTOSTART
+-- #########################
 
 -- PROGRAMS
 terminal = "kitty"

@@ -1,7 +1,9 @@
-### Rackodo's ZSH Config
-### 
-### Now viewing:
-### HISTORY
+# ####################
+# Rackodo's ZSH Config
+# --------------------
+# Now viewing:
+# HISTORY
+# ####################
 
 HISTSIZE=5000
 HISTFILE=~/.zsh_history

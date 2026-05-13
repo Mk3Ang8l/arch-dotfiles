@@ -1,7 +1,9 @@
----- Rackodo's Hyprland Config
----- 
----- Now viewing:
----- MONITORS
+-- #########################
+-- Rackodo's Hyprland Config
+-- -------------------------
+-- Now viewing:
+-- MONITORS
+-- #########################
 
 -- Fallback
 hl.monitor({
