@@ -15,3 +15,21 @@ vim.keymap.set("n", "<C-W>", "<cmd>bd<cr>", { noremap = true, desc = "Close Buff
 
 vim.keymap.set("n", "<C-Left>", "<cmd>bprevious<cr>", { noremap = true, desc = "Previous Tab" })
 vim.keymap.set("n", "<C-Right>", "<cmd>bnext<cr>", { noremap = true, desc = "Next Tab" })
+
+vim.api.nvim_create_autocmd("CursorHold", {
+	buffer = bufnr,
+	callback = function()
+		local opts = {
+			focusable = false,
+			close_events = { "CursorMoved", "CursorMovedI", "BufLeave" },
+			anchor = "NW",
+			border = "rounded",
+			source = "always",
+			prefix = " ",
+			scope = "cursor",
+		}
+		vim.diagnostic.open_float(nil, opts)
+	end,
+})
+
+vim.opt.updatetime = 10

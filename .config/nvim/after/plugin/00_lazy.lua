@@ -21,7 +21,19 @@ require("lazy").setup({
 	},
 
 	-- LSP
-	{ "neovim/nvim-lspconfig" },
+	{
+		"neovim/nvim-lspconfig",
+	},
+
+	-- Mason
+	{
+		"mason-org/mason-lspconfig.nvim",
+		opts = {},
+		dependencies = {
+			{ "mason-org/mason.nvim", opts = {} },
+			"neovim/nvim-lspconfig",
+		},
+	},
 
 	-- Treesitter
 	{
@@ -33,24 +45,74 @@ require("lazy").setup({
 		end,
 	},
 
+	{
+		"saghen/blink.cmp",
+		dependencies = {
+			"saghen/blink.lib",
+		},
+		build = function()
+			require("blink.cmp").build():wait(60000)
+		end,
+
+		---@module 'blink.cmp'
+		---@type blink.cmp.Config
+		opts = {
+			keymap = { preset = "enter" },
+			sources = {
+				default = { "lazydev", "lsp", "path", "snippets", "buffer" },
+				providers = {
+					lazydev = {
+						name = "LazyDev",
+						module = "lazydev.integrations.blink",
+						score_offset = 100,
+					},
+				},
+			},
+			fuzzy = { implementation = "lua" },
+			cmdline = {
+				completion = {
+					menu = { auto_show = true },
+				},
+			},
+			completion = {
+				keyword = { range = "full" },
+
+				accept = { auto_brackets = { enabled = true } },
+
+				menu = {
+					auto_show = true,
+
+					draw = {
+						columns = {
+							{ "label", "label_description", gap = 1 },
+							{ "kind_icon", "kind" },
+						},
+					},
+				},
+
+				documentation = { auto_show = true, auto_show_delay_ms = 100 },
+
+				ghost_text = { enabled = true },
+			},
+		},
+	},
+
+	{
+		"folke/lazydev.nvim",
+		ft = "lua",
+		opts = {
+			library = {
+				{ path = "${3rd}/luv/library", words = { "vim%.uv" } },
+			},
+		},
+	},
+
 	-- Conform
 	{
 		"stevearc/conform.nvim",
 		opts = {},
 	},
 
-	-- Autocomplete
-	{
-		"hrsh7th/nvim-cmp",
-		dependencies = {
-			"hrsh7th/cmp-nvim-lsp",
-			"hrsh7th/cmp-buffer",
-			"L3MON4D3/LuaSnip",
-			"saadparwaiz1/cmp_luasnip",
-		},
-	},
-
-	-- Gruvbox
 	{
 		"ellisonleao/gruvbox.nvim",
 		priority = 1000,
