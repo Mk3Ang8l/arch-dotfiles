@@ -6,4 +6,4 @@
 # ####################
 
 # Put Prettier in the vars
-export PRETTIERD_DEFAULT_CONFIG="/home/rkdo/.config/.prettierrc"
+export PRETTIERD_DEFAULT_CONFIG="$HOME/.config/.prettierrc"

@@ -6,4 +6,4 @@
 # ####################
 
 # Local bin
-export PATH=$PATH:/home/rkdo/.local/bin
+export PATH=$PATH:$HOME/.local/bin
